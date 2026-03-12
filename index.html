@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap"
+      rel="stylesheet"
+    />
+    <script>
+      function preventSubmission(e) {
+        e.preventDefault();
+      }
+    </script>
+    <style>
+      @font-face {
+        font-family: 'BitcountGridDoubleInk';
+        src: url('/assets/fonts/BitcountGridDoubleInk.ttf') format('truetype');
+      }
+
+      body {
+        color: burlywood;
+      }
+
+      main {
+        color: crimson;
+        font-family: Arial, Helvetica, sans-serif;
+      }
+
+      h1,
+      h2,
+      h3 {
+        font-family: 'BitcountGridDoubleInk' !important;
+      }
+
+      /* <weight>: Use a value from 100 to 900
+<uniquifier>: Use a unique and descriptive class name */
+
+      .inter-body,
+      input,
+      button {
+        font-family: 'Inter', sans-serif;
+        font-optical-sizing: auto;
+        font-weight: 400;
+        font-style: normal;
+      }
+    </style>
+  </head>
+  <body class="inter-body">
+    <h1>CSS</h1>
+    <ul>
+      <li><a href="#">HTML Recap</a></li>
+      <li><a href="/pages/css-basics.html">CSS Basics</a></li>
+    </ul>
+    <h2>HTML Recap</h2>
+    <form method="get" onsubmit="preventSubmission(event)">
+      <label for="first-name">Prenume:</label>
+      <input type="text" id="first-name" name="firstName" required />
+      <br />
+      <label>
+        Nume:
+        <input type="text" name="lastName" required minlength="2" />
+      </label>
+      <div>
+        <button type="reset">Resetează</button>
+        <!-- <button type="submit" onclick="preventSubmission(event)">
+          Trimite
+        </button> -->
+        <button>Trimite</button>
+      </div>
+    </form>
+    <button type="button" disabled>Din afara formularului!</button>
+    <main>
+      <h2>CSS Basics</h2>
+      <h3>Inherited properties</h3>
+      <ul>
+        <li>text properties</li>
+        <li>list properties</li>
+      </ul>
+    </main>
+  </body>
+</html>
